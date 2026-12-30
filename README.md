@@ -2,6 +2,10 @@
 
 A web application to organize daily scrums in a remote-first world.
 
+🚧🚧 This repo is now public archive 🚧🚧
+
+I suggest using [Daybook](https://github.com/yvzn/daybook) application instead.
+
 ## How?
 
 The app is a [Preact](https://preactjs.com/) website packaged with [ViteJS](https://vitejs.dev/).
